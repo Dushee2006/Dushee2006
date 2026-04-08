@@ -85,7 +85,7 @@ Built an interactive Power BI dashboard analysing £5.29M revenue and customer b
 - Microsoft Azure Fundamentals (AZ-900)
 - Postman Student Expert
 - Cisco Certified Ethical Hacker
-- Python for Data Analysis – Great Learning :contentReference[oaicite:4]{index=4}
+- Python for Data Analysis – Great Learning
 
 ---
 
